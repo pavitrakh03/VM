@@ -66,19 +66,6 @@ const SLIDES = [
   cite:'Mohan & Ojha, 2014'
 },
 
-// 5 ------------------------------------------------ RESEARCH SNAPSHOT
-{
-  act:'prologue', layout:'cardgrid',
-  eyebrow:'About This Study',
-  title:'How the Research Was Built',
-  cards:[
-    {n:'Objective', h:'Trace the evolution', p:'Understand how VM evolved and assess the work done on it so far, studying the different methods retailers have used to showcase products.'},
-    {n:'Gap', h:'No connected timeline', p:'Prior literature covered isolated eras or techniques — nobody had linked barter-era trade to today\'s digital storefront in one continuous story.'},
-    {n:'Method', h:'Integrative + observational', p:'A descriptive, integrative review of secondary sources (papers, books, articles) combined with first-hand observation of prominent stores, especially in India.'},
-    {n:'Scope', h:'17th century → today', p:'The journey of VM from an intuitive 17th-century art into a data-driven 21st-century retail science.'}
-  ]
-},
-
 // 6 ------------------------------------------------ ACT I DIVIDER
 {
   act:'act1', layout:'divider',
