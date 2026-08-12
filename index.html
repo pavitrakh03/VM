@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Theatre of Retail — A Chronological Study of Visual Merchandising</title>
+<meta name="description" content="An interactive lecture deck on the evolution of Visual Merchandising, from the barter era to 21st-century experiential retail.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Curtain intro overlay -->
+<div class="curtain-overlay" id="curtainOverlay" aria-hidden="true">
+  <div class="curtain-panel left"></div>
+  <div class="curtain-panel right"></div>
+  <div class="curtain-tag">
+    <span class="mono">CLICK / PRESS SPACE TO BEGIN</span>
+  </div>
+</div>
+
+<div class="house-lights" id="houseLights"></div>
+
+<!-- Top chrome -->
+<header class="chrome-top">
+  <div class="brand">
+    <span class="brand-mark">VM</span>
+    <span class="brand-text">The Theatre of Retail</span>
+  </div>
+  <div class="slide-counter mono"><span id="slideNow">01</span> / <span id="slideTotal">00</span></div>
+</header>
+
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- Stage -->
+<main class="stage" id="stage" role="region" aria-label="Presentation slides"></main>
+
+<!-- Nav arrows -->
+<button class="nav-arrow nav-prev" id="prevBtn" aria-label="Previous slide">‹</button>
+<button class="nav-arrow nav-next" id="nextBtn" aria-label="Next slide">›</button>
+
+<!-- Bottom chrome: marquee bulbs = act index -->
+<footer class="chrome-bottom">
+  <nav class="marquee-rail mono" id="marqueeRail" aria-label="Jump to act"></nav>
+</footer>
+
+<!-- Keyboard hint -->
+<div class="hint mono" id="hint">← → to navigate · Esc for overview</div>
+
+<!-- Overview / grid mode -->
+<div class="overview" id="overview" aria-hidden="true">
+  <div class="overview-grid" id="overviewGrid"></div>
+</div>
+
+<script src="assets/js/slides.js"></script>
+</body>
+</html>
